@@ -31,10 +31,10 @@
 
 		<!-- runtime dependencies -->
 		<tinyoauth2.version>0.8.1</tinyoauth2.version>
-		<jackson.version>2.21.7</jackson.version>
-		<jackson.javatime.version>2.21.7</jackson.javatime.version>
-		<cryptolib.version>2.3.0</cryptolib.version>
-		<nimbus.version>10.10</nimbus.version>
+		<jackson.version>2.21.9</jackson.version>
+		<jackson.javatime.version>2.21.9</jackson.javatime.version>
+		<cryptolib.version>2.4.0</cryptolib.version>
+		<nimbus.version>10.11</nimbus.version>
 		<slf4j.version>2.0.20</slf4j.version>
 
 		<!-- build dependencies -->
@@ -46,13 +46,13 @@
 
 		<!-- maven plugin dependencies -->
 		<dependency-check.version>13.0.0</dependency-check.version>
-		<jacoco.version>0.8.15</jacoco.version>
+		<jacoco.version>0.8.16</jacoco.version>
 		<mvn-compiler.version>3.16.0</mvn-compiler.version>
 		<mvn-jar.version>3.5.1</mvn-jar.version>
 		<mvn-surefire.version>3.6.1</mvn-surefire.version>
-		<mvn-native.version>1.1.14</mvn-native.version>
+		<mvn-native.version>1.1.20</mvn-native.version>
 		<mvn-gpg.version>3.1.0</mvn-gpg.version>
-		<exec-maven-plugin.version>3.6.4</exec-maven-plugin.version>
+		<exec-maven-plugin.version>3.7.0</exec-maven-plugin.version>
 		<junit-tree-reporter.version>2.2.0</junit-tree-reporter.version>
 	</properties>
 
